@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buildcalc-be5.pages.dev/sitemap.xml
