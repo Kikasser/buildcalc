@@ -21,3 +21,43 @@ footer{margin-top:40px;padding:25px 0;border-color:var(--line)}a:focus-visible,b
 @media print{header,footer,.bc-controls,.bc-nav,.bc-button{display:none!important}body{background:white;color:#000}.panel,.bc-article{box-shadow:none}.bc-table-wrap{overflow:visible}.bc-table th{background:#eee;color:#111}}
 
 .bc-language .bc-menu{left:auto;right:0;min-width:155px}.bc-language .language-links{display:flex;flex-direction:column;gap:2px}.bc-language{width:auto}
+
+/* Palette-led architectural canvas — espresso replaces the pale page background. */
+@media screen{
+  :root{--paper:#522a27;--surface:#e3ead6;--line:#b6c39f}
+  html{background:#522a27}
+  body{min-height:100vh;background:radial-gradient(ellipse 80% 48rem at 2% 0%,#673a31 0%,transparent 70%),radial-gradient(ellipse 75% 38rem at 100% 18%,#9cb38018 0%,transparent 75%),linear-gradient(160deg,#522a27 0%,#432522 74%,#522a27 100%);background-attachment:fixed;color:var(--espresso)}
+  header{border-color:#9cb38070}
+  header .brand,header .brand span:not(.mark){color:var(--celadon)}
+  header .brand .mark{background:var(--celadon);color:var(--espresso)}
+  header>.bc-nav>a{color:var(--celadon)}
+  header .bc-nav summary,header>select{background:var(--olive);color:var(--espresso);border-color:var(--olive)}
+  header .bc-nav details[open] summary{background:var(--celadon)}
+  .bc-menu{background:var(--surface);border-color:var(--olive)}
+  .home-hero{border-color:var(--olive);box-shadow:0 12px 36px #1c100d45}
+  .tool-hero{background:var(--celadon);border-color:var(--olive)}
+  .sectionhead h2,.sectionhead span,.bc-articles>h2,.bc-articles>p,.bc-articles>header,.bc-articles>.sectionhead a{color:var(--celadon)}
+  .bc-articles>.sectionhead a:hover{color:#f0d6a2}
+  .bc-project-card{background:var(--olive);border-color:var(--celadon)}
+  .bc-project-card:nth-child(2){background:var(--bronze);border-color:#e0be75}
+  .bc-project-card:nth-child(3){background:#522a27;color:#f0e5c9;border-color:var(--bronze)}
+  .bc-project-card:nth-child(3) small,.bc-project-card:nth-child(3) b{color:var(--celadon)}
+  .tile{background:#dce9cf;border-color:#9cb380;box-shadow:0 5px 16px #1c100d24}
+  .tile:nth-child(4n+2){background:#cbd9b7}
+  .tile:nth-child(4n+3){background:#e5d2aa;border-color:#c59849}
+  .tile:nth-child(4n+4){background:#d5dfc4}
+  .tile .go{color:#a43119}
+  .tile:hover{border-color:var(--bronze);box-shadow:0 8px 20px #1c100d45}
+  .panel,.bc-article{background:var(--surface);border-color:var(--olive);box-shadow:0 6px 24px #1c100d30}
+  input,select,textarea{background:#eef2e3;color:var(--espresso);border-color:#a0b18b}
+  .results,.bc-kpi,.bc-article .worked{background:#c9e0bd;border-color:var(--olive)}
+  .example-inputs div{background:#d5e1c6}
+  main>section.about{color:#e0e9d5}
+  main>section.about h2{color:var(--celadon)}
+  main>section.about a{color:var(--celadon)}
+  main.about{background:var(--surface);padding:30px clamp(20px,4vw,48px);margin-top:30px;border:1px solid var(--olive);border-radius:15px}
+  footer{color:#dce9cf;border-color:#9cb38070}
+  footer a,footer button{color:var(--celadon)}
+  footer a:hover,footer button:hover{color:#f0d6a2}
+  dialog{background:var(--surface)}
+}

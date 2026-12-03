@@ -2,3 +2,19 @@
 
 /* BuildCalc / Field Notes */
 html:root{--ink:#522a27;--accent:#522a27;--tint:#e2ead5;--line:#d7d1bf;--paper:#fffcf3;color:#522a27;background:#f5f1e6;color-scheme:light}.ws-header{background:#e8eddc}.ws-hero{background:linear-gradient(130deg,#522a27,#70413a);color:#fff7e8;border:1px solid #522a27}.ws-hero h1{font-family:Georgia,serif;font-weight:500}.ws-hero p{color:#f5ebd7}.ws-tag{color:#a6d49f}.ws-card,.ws-kpi{background:#fffcf3;border-color:#d7d1bf}.ws-kpi{border-top-color:#9cb380}.ws-kpi span,.ws-card p,.ws-field,.ws-small,.ws-foot{color:#60564d}.ws-btn{background:#e2ead5;color:#522a27;border-color:#9cb380}.ws-btn.primary{background:#522a27;color:#fff7e8}.ws-table th{background:#a6d49f;color:#522a27}.ws-note,.ws-explain article{background:#e2ead5;color:#522a27}.ws-field input,.ws-field select,.ws-table input,.ws-table select{color:#522a27;background:#fffdf6;border-color:#aaa38f}.ws-fill{background:#c59849}.ws-fill.neg{background:#c73e1d}.ws-track{background:#e2decf}.ws-error{background:#f6e0cf;color:#522a27}
+
+/* Same espresso canvas across the multi-room planner. */
+@media screen{
+ html:root{background:#522a27;--paper:#e3ead6;--line:#b6c39f;--tint:#c9e0bd}
+ body{min-height:100vh;background:radial-gradient(ellipse 80% 48rem at 2% 0%,#673a31 0%,transparent 70%),linear-gradient(160deg,#522a27,#432522 74%,#522a27);background-attachment:fixed}
+ .ws-header{background:#522a27;border-color:#9cb38070}
+ .ws-nav a,.ws-brand{color:#a6d49f}
+ .ws-hero{background:#a6d49f;color:#522a27;border-color:#9cb380}
+ .ws-hero p,.ws-tag{color:#522a27}
+ .ws-meta span{border-color:#522a2760}
+ .ws-card,.ws-kpi{background:#e3ead6;border-color:#9cb380;box-shadow:0 6px 24px #1c100d30}
+ .ws-field input,.ws-field select,.ws-table input,.ws-table select{background:#eef2e3;border-color:#a0b18b}
+ .ws-note,.ws-explain article{background:#c9e0bd}
+ .ws-foot{color:#dce9cf;border-color:#9cb38070}
+ .ws-foot a{color:#a6d49f}
+}
