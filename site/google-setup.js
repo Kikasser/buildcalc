@@ -13,7 +13,9 @@
   function loadGtm() {
     if (document.getElementById('google-tag-manager')) return;
     var status = window.googlefc.getGoogleConsentModeValues && window.googlefc.getGoogleConsentModeValues();
-    if (!status || status.analyticsStoragePurposeConsentStatus !== 1) return;
+    var granted = window.googlefc.ConsentModePurposeStatusEnum?.CONSENT_MODE_PURPOSE_STATUS_GRANTED;
+    if (location.hostname !== 'buildcalc-be5.pages.dev' || navigator.globalPrivacyControl === true || typeof granted !== 'number' || !status || status.analyticsStoragePurposeConsentStatus !== granted) return;
+    window.gtag('consent', 'update', {analytics_storage:'granted'});
     window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
     var tag = document.createElement('script');
     tag.id = 'google-tag-manager'; tag.async = true;
