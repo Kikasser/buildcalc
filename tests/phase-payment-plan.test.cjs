@@ -1,0 +1,3 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');const path=require('node:path');const context={module:{exports:{}},console};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../site/phase-payment-plan.js'),'utf8'),context);const {calculate}=context.module.exports;
+const r=calculate({materials:10000,labour:10000,extras:0,tax:21,deposit:10,start:30,progress:40,contingency:10,cash:25000});assert.equal(r[0],24200);assert.equal(r[1],2420);assert.equal(r[4],4840);assert.equal(r[6],26620);assert.equal(r[7],-1620);assert.equal(calculate({materials:1,labour:1,extras:0,tax:0,deposit:80,start:30,progress:0,contingency:0,cash:0}),null);
+console.log("phase-payment-plan regression passed");
