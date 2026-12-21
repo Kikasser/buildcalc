@@ -7,3 +7,44 @@
 .ws-brand{display:flex;align-items:center;gap:9px}
 .ws-brand:before{content:"";width:32px;height:32px;background:url(/favicon.svg) center/contain}
 .ws-btn.primary{background:#ff902e;color:#151c24;border-color:#ea7419}
+
+/* BuildCalc | Field drawings • Barlow Condensed, SIL OFL (Barlow-OFL.txt) */
+@font-face{font-family:BarlowBC;src:url(/barlow.woff2) format('woff2');font-style:normal;font-weight:700;font-display:swap}
+@media screen{
+:root{--signal:#ff721e;--ink:#191a19;--graphite:#191a19;--paper:#f5f4ef;--muted:#575952;--line:#d3d3cc;--copper:#ac3e00;--grid:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);--black:#151615;--mono:ui-monospace,Consolas,monospace}
+body{background:#f5f4ef}
+header,.ws-header{background:var(--black);color:white;border-color:#393a37}
+header:not(.ws-header){box-shadow:0 0 0 100vmax var(--black);clip-path:inset(0 -100vmax -1px)}
+header:has(details[open]){clip-path:none;box-shadow:none}
+header:has(details[open]):before{content:"";position:absolute;inset:0;box-shadow:0 0 0 100vmax var(--black);clip-path:inset(0 -100vmax);z-index:-1}
+header .brand,header .ws-brand,header nav>a,.bc-nav>a,.bc-nav summary{color:#faf9f5;text-decoration:none}
+header .brand span:not(.mark),.ws-tag,.hero .kicker{color:var(--signal)}
+.brand .mark{filter:grayscale(1) brightness(2);border-radius:2px}
+header .brand .mark,.ws-brand:before,header nav>.brand:before{content:"";display:inline-block;width:34px;height:34px;vertical-align:middle;margin-right:9px;background:var(--signal);filter:none;clip-path:polygon(0 26%,50% 0,100% 26%,50% 52%,0 26%,0 38%,50% 64%,100% 38%,100% 50%,50% 76%,0 50%,0 62%,50% 88%,100% 62%,100% 74%,50% 100%,0 74%)}
+header select#language,.bc-nav summary:hover,.bc-nav details[open] summary{background:#272826;color:white;border:1px solid #494a47;border-radius:3px}
+.bc-nav summary{border:1px solid transparent}
+.bc-nav summary:hover,.bc-nav details[open] summary,header nav>a:hover,.ws-nav nav a:hover{color:#ff904c}
+header :focus-visible{outline:2px solid #ff974f;outline-offset:2px}
+.hero,.ws-hero{background-color:var(--black);background-image:var(--grid);background-size:40px 40px;color:#fafaf7;border-radius:0;border-bottom:4px solid var(--signal);box-shadow:none}
+.hero:not(.home-hero),.ws-hero{background-image:linear-gradient(105deg,#171817 35%,transparent),var(--grid);background-size:100% 100%,36px 36px,36px 36px}
+.hero h1,.ws-hero h1,.sectionhead h2,.ws-card h2,.card h2,.panel h2,.bc-article h2{font-family:BarlowBC,Impact,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.012em;line-height:1.02;text-wrap:balance}
+.hero h1{color:#faf9f5}
+.hero p:not(.kicker){color:#cdceca}
+.hero:not(.home-hero) a,.tool-hero .eyebrow{color:#ff9757}
+.ws-hero,.hero:not(.home-hero){padding:clamp(22px,3vw,42px)}
+.hero:not(.home-hero) h1,.ws-hero h1{font-size:clamp(36px,5vw,68px);overflow-wrap:anywhere}
+}@media screen{
+.ws-card,.ws-kpi,.metric{background:white;border-radius:3px;box-shadow:none}
+.ws-kpi,.metric{border-top:3px solid var(--signal)}
+.ws-meta span,.ws-btn,.ws-note{border-radius:3px}
+.ws-nav nav a{color:white}
+@media(max-width:760px){
+.bc-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;border-top:1px solid #ffffff24;gap:0}
+.bc-nav summary,.bc-nav>a{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;font-size:12px;padding:6px 3px;min-height:44px;height:100%;overflow-wrap:normal;hyphens:auto}
+.bc-nav summary:after{flex:none;margin-left:6px}
+.bc-nav details+details{border-inline:1px solid #ffffff24}
+.bc-menu{top:100%}
+.bc-nav .bc-menu a{font-size:14px;padding-block:10px}
+.home-hero .hero-art p{letter-spacing:0;padding:6px;text-wrap:balance}
+}
+}

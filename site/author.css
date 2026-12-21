@@ -1,0 +1,9 @@
+/* BuildCalc | Field drawings • Barlow Condensed, SIL OFL (Barlow-OFL.txt) */
+@font-face{font-family:BarlowBC;src:url(/barlow.woff2) format('woff2');font-style:normal;font-weight:700;font-display:swap}
+@media screen{
+:root{--bg:#151615;--panel:#232422;--ink:#faf9f5;--accent:#ff853c;--muted:#cbccc6}
+.author-avatar,.author-card,.hero-author,.author-button,.email-box{border-radius:3px}
+.hero-author{border-bottom:4px solid var(--accent);background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:38px 38px}
+h1,h2{font-family:BarlowBC,sans-serif;letter-spacing:0;text-transform:uppercase;overflow-wrap:anywhere}
+.brand{border-left:6px solid var(--accent);padding-left:10px}
+}
